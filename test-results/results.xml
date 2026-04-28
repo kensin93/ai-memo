@@ -1,0 +1,42 @@
+<testsuites id="" name="" tests="3" failures="2" skipped="0" errors="0" time="46.814398999999995">
+<testsuite name="e2e\memo-edit.spec.ts" timestamp="2026-04-28T07:18:03.457Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.486" errors="0">
+<testcase name="메모 편집 › 기존 메모를 수정하면 목록에 반영된다" classname="e2e\memo-edit.spec.ts" time="5.486">
+</testcase>
+</testsuite>
+<testsuite name="e2e\memo-edit.spec.ts" timestamp="2026-04-28T07:18:03.457Z" hostname="firefox" tests="1" failures="1" skipped="0" time="0.007" errors="0">
+<testcase name="메모 편집 › 기존 메모를 수정하면 목록에 반영된다" classname="e2e\memo-edit.spec.ts" time="0.007">
+<failure message="memo-edit.spec.ts:4:7 기존 메모를 수정하면 목록에 반영된다" type="FAILURE">
+<![CDATA[  [firefox] › e2e\memo-edit.spec.ts:4:7 › 메모 편집 › 기존 메모를 수정하면 목록에 반영된다 ─────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\firefox-1489\firefox\firefox.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="e2e\memo-edit.spec.ts" timestamp="2026-04-28T07:18:03.457Z" hostname="webkit" tests="1" failures="1" skipped="0" time="0.007" errors="0">
+<testcase name="메모 편집 › 기존 메모를 수정하면 목록에 반영된다" classname="e2e\memo-edit.spec.ts" time="0.007">
+<failure message="memo-edit.spec.ts:4:7 기존 메모를 수정하면 목록에 반영된다" type="FAILURE">
+<![CDATA[  [webkit] › e2e\memo-edit.spec.ts:4:7 › 메모 편집 › 기존 메모를 수정하면 목록에 반영된다 ──────────────────────────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\masocampus\AppData\Local\ms-playwright\webkit-2191\Playwright.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
